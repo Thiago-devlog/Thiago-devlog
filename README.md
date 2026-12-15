@@ -3,7 +3,7 @@
   <img src="assets/quadro.gif" alt="Starry Pixel Sky Banner" width="60%" />
 
   <a href="https://github.com/Thiago-devlog">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A9B5C2&center=true&vCenter=true&width=750&lines=Desenvolvedor+Web;Estudante+de+Engenharia+de+Software;Focado+em+React+19%2C+Canvas+Graphics+%26+TypeScript;Solu%C3%A7%C3%B5es+Full-Stack%2C+SQL+%26+Engenharia+de+Prompts" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A9B5C2&center=true&vCenter=true&width=750&lines=Desenvolvedor+Full-Stack;Estudante+de+Engenharia+de+Software;React%2C+TypeScript%2C+Tailwind+CSS%2C+Node.js+%26+SQL;Ciberseguran%C3%A7a%2C+Python+%26+Agentes+de+IA" alt="Typing SVG" />
   </a>
 
 </div>
@@ -17,15 +17,14 @@
 <td width="60%" valign="top" style="border: none;">
 
 <p>
-Meu interesse por tecnologia começou no ensino médio, onde tive meu primeiro contato com <b>lógica e TI</b> 
-  ,aprendendo os primeiros conceitos mesmo antes de ter meu próprio computador.
+Meu interesse por tecnologia começou no ensino médio, onde tive meu primeiro contato com <b>lógica e TI</b>, aprendendo os primeiros conceitos mesmo antes de ter meu próprio computador.
 </p>
 <p>
-Atualmente, sou estudante de <b>Engenharia de Software</b> centrado em <b>desenvolvimento web moderno</b> e <b>automações</b>. Busco criar aplicações limpas e com forte rigor arquitetônico.
+Atualmente, sou estudante de <b>Engenharia de Software</b> e fundador da <b>TStudio.dev</b>, desenvolvendo vitrines digitais, painéis administrativos e aplicações web em produção com foco em arquitetura limpa, segurança e automações.
 </p>
 <p>
 <b>Tech Stack & Foco Atual:</b><br>
-React 19, TypeScript, Python (Automações & Scripts), Node.js e SQL.
+React, TypeScript, Tailwind CSS, Node.js, SQL, Python, Cibersegurança e Agentes de IA.
 </p>
 
 </td>
@@ -58,7 +57,7 @@ React 19, TypeScript, Python (Automações & Scripts), Node.js e SQL.
 ## Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,html,css,react,vite,postgres,mysql,sqlite,nodejs,git,github,vercel,windows,linux,vscode&perline=9" alt="Skill Set" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,html,css,react,vite,tailwind,nodejs,prisma,postgres,mysql,sqlite,git,github,vercel,linux,vscode&perline=10" alt="Skill Set" />
 </div>
 
 <br>
@@ -67,5 +66,5 @@ React 19, TypeScript, Python (Automações & Scripts), Node.js e SQL.
 
 <div align="center">
   <sub><code>Built with love · @Thiago-devlog</code></sub>
-  <img src="assets/lain.gif" alt="Pixel Rain Stup" width="20%" " />
+  <img src="assets/lain.gif" alt="Pixel Rain Setup" width="20%" />
 </div>
