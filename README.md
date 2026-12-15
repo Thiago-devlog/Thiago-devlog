@@ -40,7 +40,7 @@ Atualmente foco em TypeScript, React, Tailwind CSS, Node.js e SQL (PostgreSQL, M
     <img src="https://img.shields.io/badge/TStudio.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="TStudio.dev" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/thiago-anjos-750014427" target="_blank">
+  <a href="https://www.linkedin.com/in/thiago-devlog" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
