@@ -17,14 +17,11 @@
 <td width="60%" valign="top" style="border: none;">
 
 <p>
-Meu interesse por tecnologia começou no ensino médio, onde tive meu primeiro contato com <b>lógica e TI</b>, aprendendo os primeiros conceitos mesmo antes de ter meu próprio computador.
-</p>
-<p>
-Atualmente, sou estudante de <b>Engenharia de Software</b> e fundador da <b>TStudio.dev</b>, desenvolvendo vitrines digitais, painéis administrativos e aplicações web em produção com foco em arquitetura limpa, segurança e automações.
+Estudo Engenharia de Software na UNOPAR e desenvolvo sites e aplicações web como freelancer pela <a href="https://tstudiodev.com.br/" target="_blank">TStudio.dev</a>. No meu tempo livre gosto de construir projetos práticos para aprender como as coisas funcionam por baixo dos panos, de editores em Canvas e leitores EPUB offline até APIs de pagamento e laboratórios de cibersegurança em Python e Linux.
 </p>
 <p>
 <b>Tech Stack & Foco Atual:</b><br>
-React, TypeScript, Tailwind CSS, Node.js, SQL, Python, Cibersegurança e Agentes de IA.
+Atualmente foco em TypeScript, React, Tailwind CSS, Node.js e SQL (PostgreSQL, MySQL e SQLite), além de estudar segurança de aplicações, Python e agentes de IA.
 </p>
 
 </td>
@@ -39,6 +36,10 @@ React, TypeScript, Tailwind CSS, Node.js, SQL, Python, Cibersegurança e Agentes
 ## Contato
 
 <p align="center">
+  <a href="https://tstudiodev.com.br/" target="_blank">
+    <img src="https://img.shields.io/badge/TStudio.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="TStudio.dev" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/thiago-anjos-750014427" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
